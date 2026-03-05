@@ -1,0 +1,195 @@
+/* Cambios generales para el ambiente oscuro */
+body{
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f051d; /* Fondo exterior oscuro */
+    color: #e0e0e0;
+}
+.titulo-gamer{
+    font-size: 2.5rem;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    letter-spacing: 5px;
+    margin:20px 0;
+    cursor: default;
+    
+    /* Efecto de Neón Morado */
+    text-shadow: 
+        0 0 5px #bb86fc,
+        0 0 10px #bb86fc,
+        0 0 20px #8e44ad,
+        0 0 40px #8e44ad;
+    
+    /* Animación de parpadeo sutil */
+    animation: flicker 3s infinite alternate;
+}
+/* Animación para que el título parezca un letrero de neón real */
+@keyframes flicker{
+    0%, 18%, 22%, 25%, 53%, 57%, 100% {
+        text-shadow: 
+            0 0 5px #bb86fc,
+            0 0 10px #bb86fc,
+            0 0 20px #8e44ad,
+            0 0 40px #8e44ad;
+    }
+    20%, 24%, 55% {
+        text-shadow: none;
+        color: #4b0082;
+    }
+}
+/* Decoración extra: Una línea brillante debajo del título al pasar el mouse */
+.titulo-gamer::after{
+    content: '';
+    display: block;
+    width: 0;
+    height: 3px;
+    background: #bb86fc;
+    transition: width 0.4s;
+    box-shadow: 0 0 10px #bb86fc;
+}
+.titulo-gamer:hover::after{
+    width: 100%;
+}
+#contenedor{
+    width: 1000px;
+    margin: 20px auto;
+    background-color: #1a0b2e; /* Fondo del contenido */
+    border: 1px solid #3d1d5a;
+    box-shadow: 0 0 25px rgba(142, 68, 173, 0.2);
+}
+/* Header con toque neón */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    background-color: #000000;
+    border-bottom: 2px solid #8e44ad;
+}
+#logo{
+    width: 100px;
+    height: 70px;
+    background-color: #000000; /* Indigo base para el logo */
+    border-radius: 5px;
+}
+nav ul{
+    display:flex; /* menu en linea con flexbox */
+    list-style:none;
+    gap:15px;
+}
+.nav-links li a{
+    text-decoration: none;
+}
+.nav-links li a:hover{
+    color: #bb86fc; /* Efecto neón al pasar el mouse */
+    text-shadow: 0 0 10px #bb86fc;
+    list-style:none;
+}
+/* Sección de descripción */
+.descripcion{
+    width: 950px;
+    padding: 25px;
+    background: linear-gradient(135deg, #2c003e 0%, #4b0082 100%);
+    color: white;
+    text-align: center;
+}
+.reasons{
+    margin-top: 20px;
+    width: 950px;
+    padding: 25px;
+    background: linear-gradient(135deg, #2c003e 0%, #4b0082 100%);
+    color: white;
+    text-align: center;
+}
+/* Cards de juegos mejoradas */
+.card{
+    background-color: #241139;
+    border: 1px solid #4b0082;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+.card:hover{
+    transform: translateY(-5px);
+    border-color: #bb86fc;
+}
+.card p{
+    color: #d1d1d1;
+    font-size: 0.9rem;
+}
+/* Botones con degradado morado */
+button{
+    background: linear-gradient(to right, #8e44ad, #6c3483);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+button:hover{
+    background: #bb86fc;
+    color: #1a0b2e;
+    box-shadow: 0 0 15px #bb86fc;
+}
+/* Footer */
+footer{
+    background-color: #0a0412;
+    display: flex;
+    justify-content: space-between;
+    padding:15px 40px;
+    border-top: 1px solid #3d1d5a;
+    color: #8e44ad;
+}
+.icono_redes{
+    width: 40px;
+    height: 40px;
+    margin:0 10px;
+}
+
+/*  Estilos para el formulario  */
+label{
+    display: block;
+}
+.caja_form1{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.caja_coment{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.caja_boton{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+fieldset{
+    border-radius: 10px;
+    border-color: #4b0082;
+}
+.btn_enviar{
+    background: linear-gradient(to right, #5c5db4, #4754a1);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+.btn_enviar:hover{
+background: #aa9beb;
+    color: #1a0b2e;
+    box-shadow: 0 0 15px #bb86fc;
+}
+textarea{
+    border: none;
+    border-radius: 5px;
+}
